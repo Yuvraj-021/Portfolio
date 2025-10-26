@@ -167,7 +167,7 @@ const About = () => {
           viewport={{ once: true, amount: 0.3 }}
           className="mb-16"
         >
-          <motion.div variants={itemVariants} className="text-center mb-12">
+          {/* <motion.div variants={itemVariants} className="text-center mb-12">
             <h3 className="text-3xl font-bold text-gray-900 mb-6">
               Corporate & Freelance Balance
             </h3>
@@ -232,7 +232,7 @@ const About = () => {
                 </ul>
               </div>
             </div>
-          </motion.div>
+          </motion.div> */}
         </motion.div>
 
         {/* Achievements */}
